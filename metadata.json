@@ -1,0 +1,6 @@
+{
+  "name": "Cali: Bot de WhatsApp para Google Calendar",
+  "description": "Un playground interactivo para @cali, el bot de WhatsApp alimentado por Gemini que extrae eventos y citas automáticas en formato JSON para Google Calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
